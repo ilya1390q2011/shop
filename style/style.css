@@ -1,0 +1,159 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Vazirmatn", sans-serif;
+  font-optical-sizing: auto;
+  /* font-weight: <>; */
+  font-style: normal;
+  background-size: cover;
+  padding: 50px;
+  height: 100vh;
+  border-radius: 50px;
+  direction: rtl;
+  font-style: normal;
+  
+}
+header nav ul li {
+  display: inline;
+}
+
+.left-box {
+  margin-right: 700px;
+  margin-bottom: 50px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  justify-content: space-around;
+}
+
+
+.olk{
+display: flex;
+width: 110%;
+height: 1100%;
+align-items: center;
+height: auto;
+
+}
+a:visited {
+  background-color: rgb(255, 255, 255);
+}
+
+a:hover {
+  background-color:#21aa58;
+  color: white;
+}
+
+a:active {
+  background-color: black;
+  color: white;
+}
+.right {
+  background-color:#333;
+  width: 75%;
+  height: 70vh;
+  padding-top: 50px;
+  color: #ffff;
+  border-radius: 10px;
+}
+
+.left{
+  border: 2px solid;
+  border-color: #fff;
+  border-radius: 10px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+  width: 250px;
+  height: 70vh;
+background-color: #2a3440;  
+}
+
+.left a {
+    display: block;              
+    margin-bottom: 12px;        
+    
+   
+    color: #f6f3f3;                 
+    padding: 10px 15px;         
+    border-radius: 6px;         
+    font-size: 15px;
+    text-align: left;
+    transition: background-color 0.2s;
+    border: 2px solid;
+    display: flex;
+    justify-content: center;
+    
+}
+
+
+.left a:first-child { 
+    background-color: #2a3440;  
+    color: white;               
+    font-weight: bold;
+}
+
+
+.left a:not(:first-child):hover {
+    background-color: #eeeeee;   
+}
+
+
+.left a:last-child {
+    margin-bottom: 0;
+}
+
+
+.row {
+  display: flex;
+  justify-content: center;
+  justify-content: space-between;
+  padding-bottom: 20px;
+}
+.play1 a{
+  width: 300px;
+  height: 60px;
+  display: flex;
+ background-color: #21aa58;
+ justify-content: center;
+ color: #fff;
+ border-radius: 10px;
+ margin-right: 100px;
+ border: 2px solid white;
+ align-items: center;
+
+}
+
+
+
+.top-navbar {
+    background-color: #35414f; 
+    padding: 10px 20px;      
+    border-bottom: 1px solid #505f70; 
+    border-radius: 10px;
+    margin-top: 30px;
+}
+.top-navbar ul {
+    display: flex;               
+    flex-direction: row;        
+    gap: 30px;                  
+    list-style: none;           
+    padding: 0;                
+    margin: 0;                  
+    align-items: center;        
+}
+.top-navbar a {
+    color: #d0d5da;             
+    text-decoration: none;       
+    font-family: sans-serif;   
+    font-size: 14px;
+    transition: color 0.3s;    
+}
+.top-navbar a:hover {
+    color: white;
+}
